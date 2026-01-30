@@ -21,12 +21,12 @@ columns: (1fr, 1fr),
 
 == Zusammenfassung
 #show "typst": set text(fill: rgb("#2290A3"))
-#v(2em)
+#v(0em)
 #align(center)[#text(size: 30pt)[Nutzt typst, es ist sehr gut.]]
-
+#v(-2em)
 #align(center)[
 #grid(
 columns: (1fr, 1fr),
-image("/images/ameri.png", width: 170pt),
+image("/images/converted-alarm.gif", width: 180pt),
 [#align(horizon+center)[#text(size: 30pt)[Fragen?]]]
 )]

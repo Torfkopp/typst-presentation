@@ -16,17 +16,21 @@
 == Wofür?
 // Eine Auflistung, wofür man Typst verwenden kann
 
-- .typ exportierbar zu PDF, PNG, SVG, HTML (in Arbeit), TeX
+#columns(2)[
+    - .typ exportierbar zu PDF, PNG, SVG, HTML (in Arbeit), TeX
 
-- Aufsätze, Artikel, wissenschaftliche Arbeiten, Bücher, Berichte, Hausaufgaben uvm.
+    - Aufsätze, Artikel, wissenschaftliche Arbeiten, Bücher, Berichte, Hausaufgaben uvm.
 
-- Präsentationen und Slides (wie diese)
+    - Präsentationen und Slides (wie diese)
 
-- Flyer, Poster
+    - Flyer, Poster
 
-- Automatisiertes Erstellen von PDFs
+    - Automatisiertes Erstellen von PDFs
 
-- Graphiken, Diagramme, Plots
+    - Graphiken, Diagramme, Plots
+  #colbreak()
+  #image("../images/ameri.png", width: 200pt)
+]
 
 == Warum?
 // Warum man Typst anstatt von LaTeX, Word oder anderen Tools verwenden sollte
@@ -56,7 +60,7 @@
 
 == Wie und Wo?
 // Kurze Erklärung, wie man Typst benutzen kann
-
+#columns(2)[
 #v(1em)
 
 - Online
@@ -72,5 +76,6 @@
     - Jeder Editor somit möglich
     - Live Ausgabe-Anzeige im Browser
   - Typst Desktop Apps
-  
-  
+ #colbreak
+ #image("../images/wololo-age-of-empires.gif", width: 190pt) 
+] 
