@@ -123,7 +123,7 @@ Zum Erstellen, nutzt man eine Funktion:
     university: none,
     footer-title: "Typst",
     footer-subtitle: "Super",
-    logo: "/presentation/images/typst_t.svg",
+    logo: "/images/typst_t.svg",
     // Optional Styling
     ratio: 16/9,
     layout: "medium",
